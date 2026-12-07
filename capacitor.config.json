@@ -1,0 +1,8 @@
+{
+  "appId": "com.pupjung126.memo",
+  "appName": "Memo",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}

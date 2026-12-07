@@ -1,0 +1,11 @@
+{
+  "name": "voice-memo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple voice memo app",
+  "dependencies": {
+    "@capacitor/android": "^6.2.4",
+    "@capacitor/cli": "^6.2.4",
+    "@capacitor/core": "^6.2.4"
+  }
+}

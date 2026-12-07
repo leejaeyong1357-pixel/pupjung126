@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Voice Memo</title>
+<meta name="theme-color" content="#111318" />
+<link rel="manifest" href="manifest.json" />
+<link rel="apple-touch-icon" href="icon-192.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="Memo" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <h1>Memo</h1>
+    </header>
+
+    <main class="recorder">
+      <div class="timer" id="timer">00:00</div>
+      <button id="recBtn" class="rec-btn" aria-label="녹음 시작/정지">
+        <span class="rec-btn-inner"></span>
+      </button>
+      <p class="hint" id="hint">버튼을 눌러 녹음을 시작하세요</p>
+    </main>
+
+    <section class="list-wrap">
+      <div class="list-head">
+        <span>녹음 목록</span>
+        <span id="count" class="count">0</span>
+      </div>
+      <ul id="list" class="list"></ul>
+      <p id="empty" class="empty">저장된 녹음이 없습니다</p>
+    </section>
+  </div>
+
+  <audio id="player" preload="none"></audio>
+
+  <script src="app.js"></script>
+</body>
+</html>
